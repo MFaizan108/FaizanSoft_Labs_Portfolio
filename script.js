@@ -712,7 +712,7 @@
 
       // Build direct WhatsApp & Email handoff URLs using entered values
       const summaryText = `Hello FaizanSoft Labs!\nName: ${name}\nEmail: ${email}\nService: ${service}\nProject Details: ${message}`;
-      const waUrl = `https://wa.me/923411481043?text=${encodeURIComponent(summaryText)}`;
+      const waUrl = `https://wa.me/923411581043?text=${encodeURIComponent(summaryText)}`;
       const mailtoUrl = `mailto:contact@faizansoft.site?subject=${encodeURIComponent(
         `Project Inquiry: ${service} — ${name}`
       )}&body=${encodeURIComponent(summaryText)}`;
