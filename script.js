@@ -717,25 +717,32 @@
         `Project Inquiry: ${service} — ${name}`
       )}&body=${encodeURIComponent(summaryText)}`;
 
-      // If Web3Forms key is not yet configured, provide instant guided confirmation + direct send links
-      if (!accessKey || accessKey === "YOUR_WEB3FORMS_ACCESS_KEY") {
+      if (!accessKey) {
         showInlineStatus(
-          "success",
-          `<strong>Inquiry prepared for FaizanSoft Labs!</strong> Web3Forms AJAX is wired and ready—add your access key to send silently, or dispatch this inquiry right now via WhatsApp or Email:
+          "error",
+          `Form submission key is missing. You can reach us directly below:
           <div class="form-status-actions">
             <a href="${waUrl}" target="_blank" rel="noopener noreferrer">Send via WhatsApp &rarr;</a>
             <a href="${mailtoUrl}">Open in Email Client &rarr;</a>
           </div>`
         );
-        showToast("Inquiry ready! Send instantly via WhatsApp or Email.", "success", 5200);
-        contactForm.reset();
+        showToast("Unable to submit form. Direct contact links are ready below.", "error", 5200);
         return;
       }
 
       // Live Web3Forms AJAX submission
       setLoadingState(true);
       try {
-        const payload = Object.fromEntries(formData.entries());
+        const payload = {
+          access_key: accessKey,
+          subject: String(formData.get("subject") || "New Project Inquiry — FaizanSoft Labs"),
+          from_name: String(formData.get("from_name") || "FaizanSoft Labs Website"),
+          botcheck: Boolean(formData.get("botcheck")),
+          name,
+          email,
+          service,
+          message
+        };
         const response = await fetch("https://api.web3forms.com/submit", {
           method: "POST",
           headers: {
@@ -756,7 +763,7 @@
         } else {
           throw new Error(result.message || "Submission failed");
         }
-      } catch {
+      } catch (error) {
         showInlineStatus(
           "error",
           `We couldn't submit the form automatically right now. You can send your exact inquiry directly below:
@@ -765,7 +772,7 @@
             <a href="${mailtoUrl}">Send via Email &rarr;</a>
           </div>`
         );
-        showToast("Network issue submitting form. Direct links are ready below.", "error", 5200);
+        showToast("Could not submit form. Direct WhatsApp & Email links are ready below.", "error", 5200);
       } finally {
         setLoadingState(false);
       }
