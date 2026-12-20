@@ -293,20 +293,19 @@
     });
   }
 
-  function createProjectCard(project) {
+  function createProjectCard(project, canonicalIndex) {
     const card = document.createElement("article");
     card.className = "project-card";
     card.dataset.id = project.id;
+
+    const indexLabel = String(canonicalIndex + 1).padStart(2, "0");
 
     const liveBadgeHtml = project.liveUrl
       ? `<span class="live-badge"><span class="dot" aria-hidden="true"></span>Live</span>`
       : "";
 
     const liveButtonHtml = project.liveUrl
-      ? `<a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn-live" aria-label="Open ${project.title} live site">
-           <span>Live</span>
-           <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-         </a>`
+      ? `<a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn-live" aria-label="Open ${project.title} live site">Live &nearr;</a>`
       : "";
 
     const techTagsHtml = project.tech
@@ -317,7 +316,10 @@
     card.innerHTML = `
       <div class="project-banner ${project.theme}">
         <div class="project-banner-top">
-          <span class="project-category-badge">${project.badge}</span>
+          <div class="project-index-group">
+            <span class="project-index">${indexLabel}</span>
+            <span class="project-category-badge">${project.badge}</span>
+          </div>
           ${liveBadgeHtml}
         </div>
         <div class="project-banner-visual">
@@ -331,7 +333,7 @@
         <div class="tag-row">${techTagsHtml}</div>
         <div class="project-actions">
           <button type="button" class="btn-details" data-project-id="${project.id}">
-            <span>View Details</span>
+            <span>View Specs</span>
             <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </button>
           ${liveButtonHtml}
@@ -353,7 +355,8 @@
     portfolioGrid.innerHTML = "";
     const fragment = document.createDocumentFragment();
     filtered.forEach((project) => {
-      fragment.appendChild(createProjectCard(project));
+      const canonicalIndex = PROJECTS.indexOf(project);
+      fragment.appendChild(createProjectCard(project, canonicalIndex));
     });
     portfolioGrid.appendChild(fragment);
   }
@@ -510,8 +513,35 @@
   });
 
   /* ========================================================================
-     5. Header Scroll State, Active Nav Links & Mobile Menu
+     5. Top Announcement Bar Dismiss, Header Scroll State & Mobile Menu
      ======================================================================== */
+  const announcementBar = document.getElementById("announcement-bar");
+  const announcementDismiss = document.getElementById("announcement-dismiss");
+  const ANNOUNCEMENT_KEY = "fsl_hiring_bar_dismissed";
+
+  if (announcementBar) {
+    try {
+      if (window.sessionStorage && window.sessionStorage.getItem(ANNOUNCEMENT_KEY) === "1") {
+        announcementBar.hidden = true;
+      }
+    } catch {
+      // Ignore storage access errors in restricted browsing modes
+    }
+
+    if (announcementDismiss) {
+      announcementDismiss.addEventListener("click", () => {
+        announcementBar.hidden = true;
+        try {
+          if (window.sessionStorage) {
+            window.sessionStorage.setItem(ANNOUNCEMENT_KEY, "1");
+          }
+        } catch {
+          // Ignore storage access errors
+        }
+      });
+    }
+  }
+
   const siteHeader = document.querySelector(".site-header");
   const menuToggle = document.getElementById("menu-toggle");
   const mobileMenu = document.getElementById("mobile-menu");

@@ -23,7 +23,7 @@
   <meta name="twitter:description" content="Custom Web, Android, AI, and Unity 2D/3D Game Development studio serving clients worldwide.">
   <meta name="twitter:image" content="https://faizansoft.site/assets/logo.jpeg">
   <meta name="twitter:image:alt" content="FaizanSoft Labs — Software &amp; Game Development Studio Logo">
-  <meta name="theme-color" content="#0b0f17">
+  <meta name="theme-color" content="#090b0f">
 
   <!-- Favicon -->
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -34,7 +34,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css">
@@ -67,12 +67,28 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Ambient Background Layers -->
+  <!-- Architectural Faint Grid Background -->
   <div class="bg-ambient" aria-hidden="true">
-    <div class="bg-orb bg-orb-cyan"></div>
-    <div class="bg-orb bg-orb-indigo"></div>
-    <div class="bg-orb bg-orb-amber"></div>
     <div class="bg-grid"></div>
+  </div>
+
+  <!-- Top Hiring Announcement Bar -->
+  <div class="announcement-bar" id="announcement-bar" role="region" aria-label="Hiring announcement">
+    <div class="container announcement-inner">
+      <div class="announcement-content">
+        <span class="hiring-dot" aria-hidden="true"></span>
+        <span class="announcement-text">
+          <strong>Now Hiring:</strong> Commission-Based Client Hunters (Remote &middot; Flexible Hours) &mdash;
+        </span>
+        <a href="careers.html" class="announcement-link">Apply Now &rarr;</a>
+      </div>
+      <button
+        type="button"
+        class="announcement-dismiss"
+        id="announcement-dismiss"
+        aria-label="Dismiss announcement bar"
+      >&times;</button>
+    </div>
   </div>
 
   <!-- Navigation -->
@@ -80,7 +96,7 @@
     <nav class="navbar container" aria-label="Primary navigation">
       <a href="#top" class="brand" aria-label="FaizanSoft Labs Home">
         <span class="brand-logo-wrap">
-          <img src="assets/logo.jpeg" alt="FaizanSoft Labs Logo" class="brand-logo" width="42" height="42">
+          <img src="assets/logo.jpeg" alt="FaizanSoft Labs Logo" class="brand-logo" width="36" height="36">
         </span>
         <span class="brand-text">
           <span class="brand-name">FaizanSoft Labs</span>
@@ -127,259 +143,267 @@
         </ul>
         <div class="mobile-menu-actions">
           <a href="#contact" class="btn btn-primary btn-block mobile-nav-link">Start a Project</a>
-          <a href="https://wa.me/923411581043?text=Hello%20FaizanSoft%20Labs%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-block">Chat on WhatsApp</a>
+          <a href="https://wa.me/923411581043?text=Hello%20FaizanSoft%20Labs%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-block">Chat on WhatsApp</a>
         </div>
       </div>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- Hero Section -->
+    <!-- Asymmetric Editorial Hero Section -->
     <section class="hero section" aria-labelledby="hero-heading">
       <div class="container hero-grid">
         <div class="hero-content reveal">
-          <div class="eyebrow-pill">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            <span>Engineering Digital Products Worldwide</span>
-          </div>
+          <p class="hero-eyebrow">
+            <span>Software &amp; Game Engineering Studio</span>
+            <span class="hero-eyebrow-sep" aria-hidden="true">&middot;</span>
+            <span>Est. Bahawalpur, Global Delivery</span>
+          </p>
 
           <h1 id="hero-heading" class="hero-title">
-            Custom <span class="gradient-text">Web, Android, AI</span> &amp;
-            <span class="gradient-text-warm">Unity 2D/3D Game</span> Development
+            Custom software &amp; games
+            <span class="hero-title-muted">engineered for production.</span>
           </h1>
 
           <p class="hero-subtitle">
-            FaizanSoft Labs partners with startups, enterprises, and creators to engineer scalable Django &amp; SaaS platforms, intuitive Android apps, intelligent AI automation pipelines, and immersive Unity 6 games—from first blueprint to global launch.
+            FaizanSoft Labs partners with founders and enterprises worldwide to architect scalable Django &amp; SaaS platforms, Android apps, AI automation systems, and Unity 6 games.
           </p>
 
           <div class="hero-actions">
-            <a href="#portfolio" class="btn btn-primary btn-lg">
-              <span>View Our Work</span>
+            <a href="#contact" class="btn btn-primary btn-lg">
+              <span>Start a Project</span>
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </a>
-            <a href="#contact" class="btn btn-glass btn-lg">
-              <span>Get a Quote</span>
+            <a href="#portfolio" class="btn btn-outline btn-lg">
+              <span>Explore Work</span>
             </a>
-            <a href="https://wa.me/923411581043?text=Hello%20FaizanSoft%20Labs%2C%20I%20would%20like%20to%20request%20a%20project%20quote." target="_blank" rel="noopener noreferrer" class="hero-whatsapp-link" aria-label="Get a quick quote on WhatsApp">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-              <span>WhatsApp Quote</span>
-            </a>
-          </div>
-
-          <div class="hero-metrics" aria-label="Agency highlights">
-            <div class="metric-item">
-              <span class="metric-value">11+</span>
-              <span class="metric-label">Shipped Products</span>
-            </div>
-            <div class="metric-divider" aria-hidden="true"></div>
-            <div class="metric-item">
-              <span class="metric-value">4</span>
-              <span class="metric-label">Core Disciplines</span>
-            </div>
-            <div class="metric-divider" aria-hidden="true"></div>
-            <div class="metric-item">
-              <span class="metric-value">10</span>
-              <span class="metric-label">Internship Tracks</span>
-            </div>
-            <div class="metric-divider" aria-hidden="true"></div>
-            <div class="metric-item">
-              <span class="metric-value">Global</span>
-              <span class="metric-label">Client Delivery</span>
-            </div>
           </div>
         </div>
 
-        <!-- Hero Visual Showcase Card -->
-        <div class="hero-visual reveal" style="--delay: 120ms;">
-          <div class="studio-showcase glass-card">
-            <div class="circuit-ring circuit-ring-outer" aria-hidden="true"></div>
-            <div class="circuit-ring circuit-ring-inner" aria-hidden="true"></div>
+        <!-- Right Column: Live Engineering Bento / Studio Proof Panel -->
+        <aside class="proof-panel reveal" style="--delay: 90ms;" aria-label="Studio engineering metrics">
+          <div class="proof-panel-header">
+            <span class="proof-status">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Accepting New Projects
+            </span>
+            <span class="proof-domain">faizansoft.site</span>
+          </div>
 
-            <div class="showcase-header">
-              <div class="window-dots" aria-hidden="true">
-                <span></span><span></span><span></span>
+          <div class="proof-grid">
+            <div class="proof-cell">
+              <div class="proof-cell-top">
+                <span class="proof-value">11+</span>
+                <span class="proof-index">01</span>
               </div>
-              <span class="showcase-badge">faizansoft.site</span>
+              <span class="proof-label">Shipped Products</span>
+              <span class="proof-meta">Web, AI &amp; Games</span>
             </div>
 
-            <div class="showcase-brand-center">
-              <img src="assets/logo.jpeg" alt="FaizanSoft Labs Studio Emblem" class="showcase-logo" width="168" height="168">
+            <div class="proof-cell">
+              <div class="proof-cell-top">
+                <span class="proof-value">04</span>
+                <span class="proof-index">02</span>
+              </div>
+              <span class="proof-label">Core Disciplines</span>
+              <span class="proof-meta">Django &middot; Android &middot; AI &middot; Unity 6</span>
             </div>
 
-            <div class="showcase-stack-grid">
-              <div class="stack-chip">
-                <span class="stack-dot cyan"></span>
-                <div>
-                  <strong>Web &amp; SaaS</strong>
-                  <small>Python · Django · REST APIs</small>
-                </div>
+            <div class="proof-cell">
+              <div class="proof-cell-top">
+                <span class="proof-value">10</span>
+                <span class="proof-index">03</span>
               </div>
-              <div class="stack-chip">
-                <span class="stack-dot indigo"></span>
-                <div>
-                  <strong>Android Apps</strong>
-                  <small>Native UI · Cloud Backends</small>
-                </div>
-              </div>
-              <div class="stack-chip">
-                <span class="stack-dot amber"></span>
-                <div>
-                  <strong>Unity 6 Games</strong>
-                  <small>2D/3D · URP · Physics</small>
-                </div>
-              </div>
-              <div class="stack-chip">
-                <span class="stack-dot emerald"></span>
-                <div>
-                  <strong>AI &amp; Automation</strong>
-                  <small>WebGL · Vision · Pipelines</small>
-                </div>
-              </div>
+              <span class="proof-label">Internship Tracks</span>
+              <span class="proof-meta"><a href="https://internship.faizansoft.site" target="_blank" rel="noopener noreferrer">internship.faizansoft.site</a></span>
             </div>
 
-            <div class="showcase-footer">
-              <span class="status-indicator">
-                <span class="pulse-dot" aria-hidden="true"></span>
-                Accepting new client projects
-              </span>
-              <a href="#portfolio" class="showcase-link">Explore 11 projects &rarr;</a>
+            <div class="proof-cell">
+              <div class="proof-cell-top">
+                <span class="proof-value">24/7</span>
+                <span class="proof-index">04</span>
+              </div>
+              <span class="proof-label">Global Client Delivery</span>
+              <span class="proof-meta">UK &middot; US &middot; EU &middot; PK</span>
             </div>
           </div>
-        </div>
+
+          <div class="proof-panel-footer">
+            <span>Bahawalpur, PK &middot; Remote Worldwide</span>
+            <a href="#portfolio">View 11 case studies &rarr;</a>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <!-- Services Section -->
+    <!-- Full-Width Horizontal Tech Stack Strip -->
+    <div class="tech-strip" aria-label="Core technology stack">
+      <div class="container tech-strip-inner">
+        <span class="tech-strip-label">STACK //</span>
+        <ul class="tech-strip-list">
+          <li class="tech-strip-item">Python</li>
+          <li class="tech-strip-item">Django</li>
+          <li class="tech-strip-item">REST APIs</li>
+          <li class="tech-strip-item">React</li>
+          <li class="tech-strip-item">Unity 6</li>
+          <li class="tech-strip-item">URP</li>
+          <li class="tech-strip-item">Android</li>
+          <li class="tech-strip-item">PostgreSQL</li>
+          <li class="tech-strip-item">WebGL</li>
+          <li class="tech-strip-item">AWS / Oracle Cloud</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Services Section (Numbered 2x2 Swiss Bento Grid) -->
     <section class="section" id="services" aria-labelledby="services-heading">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">What We Build</span>
-          <h2 id="services-heading" class="section-title">Full-Cycle Engineering Services</h2>
+          <div class="section-header-main">
+            <span class="section-tag">01 / Capabilities</span>
+            <h2 id="services-heading" class="section-title">Full-Cycle Engineering Services</h2>
+          </div>
           <p class="section-desc">
-            From enterprise Django platforms and Android applications to AI-powered web tools and Unity 6 games, we architect reliable software built to perform and scale.
+            From enterprise Django platforms and native Android apps to AI-powered browser tools and Unity 6 games, we deliver maintainable systems built for production scale.
           </p>
         </div>
 
-        <div class="services-grid">
-          <!-- Service 1 -->
-          <article class="service-card glass-card reveal">
-            <div class="service-icon icon-cyan" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="m7 8 3 3-3 3"/><path d="M13 14h4"/></svg>
+        <div class="services-grid reveal">
+          <!-- 01 Web & SaaS -->
+          <article class="service-card">
+            <div class="service-card-head">
+              <span class="service-num">01</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="m7 8 3 3-3 3"/><path d="M13 14h4"/></svg>
+              </div>
             </div>
-            <h3>Web Development &amp; SaaS</h3>
+            <h3>Web &amp; SaaS</h3>
             <p>
-              High-performance web applications, scalable multi-tenant SaaS products, custom ERP platforms, and e-commerce marketplaces powered by Python, Django, and robust REST APIs.
+              High-throughput web applications, multi-tenant SaaS products, custom retail ERPs, and multi-vendor marketplaces built on Python, Django, React, and structured REST APIs.
             </p>
             <ul class="service-features">
-              <li>Python, Django &amp; DRF REST APIs</li>
-              <li>Custom ERP &amp; Multi-Vendor E-Commerce</li>
-              <li>Secure Auth, Payments &amp; Cloud Deployment</li>
+              <li>Python, Django &amp; DRF REST API architecture</li>
+              <li>Custom ERP, RBAC &amp; multi-vendor e-commerce</li>
+              <li>PostgreSQL modeling, payments &amp; cloud deployment</li>
             </ul>
             <div class="tag-row">
               <span class="tech-tag">Python</span>
               <span class="tech-tag">Django</span>
-              <span class="tech-tag">REST APIs</span>
-              <span class="tech-tag">ERP &amp; SaaS</span>
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">PostgreSQL</span>
             </div>
           </article>
 
-          <!-- Service 2 -->
-          <article class="service-card glass-card reveal" style="--delay: 80ms;">
-            <div class="service-icon icon-indigo" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/><path d="M9 6h6"/></svg>
+          <!-- 02 Android Apps -->
+          <article class="service-card">
+            <div class="service-card-head">
+              <span class="service-num">02</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/><path d="M9 6h6"/></svg>
+              </div>
             </div>
-            <h3>Mobile App Development</h3>
+            <h3>Android Apps</h3>
             <p>
-              Custom Android applications designed with clean, modern interfaces, smooth responsiveness, offline resilience, and seamless real-time backend &amp; API integration.
+              Custom Android applications built with clean native interfaces, resilient offline sync, responsive layouts, and reliable real-time cloud backend integration.
             </p>
             <ul class="service-features">
-              <li>Custom Android UI/UX Architecture</li>
-              <li>Real-Time API &amp; Cloud Sync Integration</li>
-              <li>Performance Tuning &amp; Play Store Readiness</li>
+              <li>Custom Android UI/UX architecture</li>
+              <li>Real-time REST &amp; Firebase cloud synchronization</li>
+              <li>Performance profiling &amp; Play Store release readiness</li>
             </ul>
             <div class="tag-row">
               <span class="tech-tag">Android</span>
               <span class="tech-tag">Kotlin / Java</span>
-              <span class="tech-tag">REST &amp; Firebase</span>
-              <span class="tech-tag">Clean UI</span>
+              <span class="tech-tag">REST APIs</span>
+              <span class="tech-tag">Firebase</span>
             </div>
           </article>
 
-          <!-- Service 3 -->
-          <article class="service-card glass-card reveal" style="--delay: 160ms;">
-            <div class="service-icon icon-amber" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="15" y1="13" x2="15.01" y2="13"/><line x1="18" y1="11" x2="18.01" y2="11"/><rect x="2" y="6" width="20" height="12" rx="4"/></svg>
+          <!-- 03 Unity 6 Games -->
+          <article class="service-card">
+            <div class="service-card-head">
+              <span class="service-num">03</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="15" y1="13" x2="15.01" y2="13"/><line x1="18" y1="11" x2="18.01" y2="11"/><rect x="2" y="6" width="20" height="12" rx="4"/></svg>
+              </div>
             </div>
-            <h3>Game Development</h3>
+            <h3>Unity 6 Games</h3>
             <p>
-              Engaging 2D and 3D games for mobile and PC built in Unity 6, featuring crisp URP visuals, responsive physics, polished gameplay loops, and intuitive touch/desktop controls.
+              Polished 2D and 3D games for mobile and PC engineered in Unity 6 with Universal Render Pipeline (URP), custom physics, responsive controls, and smooth 60 FPS targets.
             </p>
             <ul class="service-features">
-              <li>Unity 6 (2D &amp; 3D) with URP Rendering</li>
-              <li>Custom Physics, AI &amp; Progression Mechanics</li>
-              <li>Mobile &amp; PC Optimization + Game Feel</li>
+              <li>Unity 6 (2D &amp; 3D) with URP &amp; PBR pipelines</li>
+              <li>Custom physics, enemy AI &amp; progression loops</li>
+              <li>Mobile touch ergonomics &amp; frame-rate optimization</li>
             </ul>
             <div class="tag-row">
               <span class="tech-tag">Unity 6</span>
               <span class="tech-tag">C#</span>
-              <span class="tech-tag">URP &amp; PBR</span>
+              <span class="tech-tag">URP / PBR</span>
               <span class="tech-tag">Mobile &amp; PC</span>
             </div>
           </article>
 
-          <!-- Service 4 -->
-          <article class="service-card glass-card reveal" style="--delay: 240ms;">
-            <div class="service-icon icon-emerald" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M12 18v4"/><path d="m4.93 4.93 2.83 2.83"/><path d="m16.24 16.24 2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="m4.93 19.07 2.83-2.83"/><path d="m16.24 7.76 2.83-2.83"/><circle cx="12" cy="12" r="4"/></svg>
+          <!-- 04 AI & Automation -->
+          <article class="service-card">
+            <div class="service-card-head">
+              <span class="service-num">04</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M12 18v4"/><path d="m4.93 4.93 2.83 2.83"/><path d="m16.24 16.24 2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="m4.93 19.07 2.83-2.83"/><path d="m16.24 7.76 2.83-2.83"/><circle cx="12" cy="12" r="4"/></svg>
+              </div>
             </div>
-            <h3>AI &amp; Automation Tools</h3>
+            <h3>AI &amp; Automation</h3>
             <p>
-              Browser-based AI products, intelligent workflow automation pipelines, and custom bots engineered to eliminate manual bottlenecks and unlock next-gen capabilities.
+              Browser-based AI restoration products, fault-tolerant cloud automation pipelines, and custom operational bots designed to eliminate repetitive manual workflows.
             </p>
             <ul class="service-features">
-              <li>Browser-Based AI &amp; WebGL Image Tools</li>
-              <li>Cloud-Deployed Workflow Automation</li>
-              <li>Custom Bots, Scrapers &amp; Triage Systems</li>
+              <li>Browser-based AI vision &amp; WebGL shader tools</li>
+              <li>Headless cloud-deployed automation pipelines</li>
+              <li>Custom bots, triage workflows &amp; scheduled queues</li>
             </ul>
             <div class="tag-row">
-              <span class="tech-tag">AI / ML</span>
+              <span class="tech-tag">AI / Vision</span>
               <span class="tech-tag">WebGL</span>
               <span class="tech-tag">Automation</span>
-              <span class="tech-tag">Custom Bots</span>
+              <span class="tech-tag">Cloud Linux</span>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Portfolio Section -->
+    <!-- Portfolio Section (Editorial Case-Study Tiles) -->
     <section class="section" id="portfolio" aria-labelledby="portfolio-heading">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">Selected Work</span>
-          <h2 id="portfolio-heading" class="section-title">Featured Projects &amp; Products</h2>
+          <div class="section-header-main">
+            <span class="section-tag">02 / Selected Work</span>
+            <h2 id="portfolio-heading" class="section-title">Shipped Products &amp; Case Studies</h2>
+          </div>
           <p class="section-desc">
-            Explore our shipped web platforms, AI tools, cloud automation pipelines, and Unity 3D games. Click any project card to inspect architecture highlights and live links.
+            Production web platforms, AI tools, cloud pipelines, and Unity 3D games. Select any tile to inspect technical architecture, deliverables, and live deployments.
           </p>
         </div>
 
-        <!-- Category Filter Tabs -->
-        <div class="portfolio-filters reveal" role="tablist" aria-label="Filter projects by category">
-          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">
-            All <span class="filter-count" data-count="all">11</span>
-          </button>
-          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web">
-            Web &amp; SaaS <span class="filter-count" data-count="web">5</span>
-          </button>
-          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="ai">
-            AI &amp; Tools <span class="filter-count" data-count="ai">6</span>
-          </button>
-          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="games">
-            Games <span class="filter-count" data-count="games">3</span>
-          </button>
+        <div class="portfolio-toolbar reveal">
+          <div class="portfolio-filters" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">
+              All <span class="filter-count" data-count="all">11</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web">
+              Web &amp; SaaS <span class="filter-count" data-count="web">5</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="ai">
+              AI &amp; Tools <span class="filter-count" data-count="ai">6</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="games">
+              Games <span class="filter-count" data-count="games">3</span>
+            </button>
+          </div>
+          <span class="portfolio-hint">INDEX 01&ndash;11 // CLICK FOR SPECS</span>
         </div>
 
-        <!-- Portfolio Grid (Populated cleanly by script.js with fallback noscript content) -->
+        <!-- Portfolio Grid (Populated by script.js) -->
         <div class="portfolio-grid" id="portfolio-grid" aria-live="polite"></div>
 
         <noscript>
@@ -388,77 +412,66 @@
       </div>
     </section>
 
-    <!-- Our Process Section -->
+    <!-- Process Section (4-Column Horizontal Editorial Timeline) -->
     <section class="section" id="process" aria-labelledby="process-heading">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">How We Work</span>
-          <h2 id="process-heading" class="section-title">Our 4-Step Delivery Process</h2>
+          <div class="section-header-main">
+            <span class="section-tag">03 / Methodology</span>
+            <h2 id="process-heading" class="section-title">From Scope to Production</h2>
+          </div>
           <p class="section-desc">
-            A transparent, milestone-driven workflow designed to keep your product on schedule, on budget, and engineered to production standards.
+            A disciplined, milestone-based engineering process built around clear specifications, weekly builds, and predictable delivery.
           </p>
         </div>
 
         <div class="process-grid">
-          <article class="process-card glass-card reveal">
-            <div class="process-step-num">01</div>
-            <div class="process-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
-            </div>
+          <article class="process-card reveal">
+            <span class="process-step-num">01 //</span>
             <h3>Discovery</h3>
             <p>
-              We analyze your business goals, user flows, and technical requirements to map out a clear architecture, feature scope, and milestone timeline.
+              We break down business objectives, user journeys, and technical constraints into a written feature scope, milestone schedule, and fixed estimate.
             </p>
           </article>
 
-          <article class="process-card glass-card reveal" style="--delay: 80ms;">
-            <div class="process-step-num">02</div>
-            <div class="process-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
-            </div>
-            <h3>Design &amp; Prototyping</h3>
+          <article class="process-card reveal" style="--delay: 70ms;">
+            <span class="process-step-num">02 //</span>
+            <h3>Architecture</h3>
             <p>
-              We craft sleek UI/UX prototypes, interactive wireframes, database schemas, or playable game greyboxes so you can validate the experience early.
+              We design relational schemas, API contracts, UI wireframes, or playable Unity greyboxes so every core workflow is validated before full build-out.
             </p>
           </article>
 
-          <article class="process-card glass-card reveal" style="--delay: 160ms;">
-            <div class="process-step-num">03</div>
-            <div class="process-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
-            </div>
-            <h3>Development &amp; QA</h3>
+          <article class="process-card reveal" style="--delay: 140ms;">
+            <span class="process-step-num">03 //</span>
+            <h3>Build &amp; QA</h3>
             <p>
-              Clean, modular code built in iterative sprints with regular demos, automated &amp; device testing, performance optimization, and security checks.
+              Modular code delivered in iterative sprints with staging demos, cross-device QA, security verification, and frame-rate or query optimization.
             </p>
           </article>
 
-          <article class="process-card glass-card reveal" style="--delay: 240ms;">
-            <div class="process-step-num">04</div>
-            <div class="process-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
-            </div>
-            <h3>Deployment &amp; Support</h3>
+          <article class="process-card reveal" style="--delay: 210ms;">
+            <span class="process-step-num">04 //</span>
+            <h3>Launch &amp; Scale</h3>
             <p>
-              Smooth launch to cloud servers, custom domains, or app stores—backed by monitoring, documentation, and ongoing post-launch maintenance.
+              Zero-friction deployment to cloud servers, custom domains, or app stores—backed by clean documentation, monitoring, and ongoing support.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Internship & Community Banner -->
+    <!-- Internship & Community Panel -->
     <section class="section" id="internship" aria-labelledby="internship-heading">
       <div class="container">
-        <div class="internship-banner glass-card reveal">
-          <div class="internship-glow" aria-hidden="true"></div>
+        <div class="internship-banner reveal">
           <div class="internship-content">
-            <span class="section-tag tag-amber">Talent &amp; Community</span>
+            <span class="section-tag">04 / Talent &amp; Community</span>
             <h2 id="internship-heading" class="internship-title">
-              FaizanSoft Labs <span class="gradient-text">Internship Program</span>
+              FaizanSoft Labs Internship Program
             </h2>
             <p class="internship-desc">
-              Launch your tech career with hands-on industry mentorship across <strong>10 specialized tracks</strong>—covering Web Development, Python/Django, Android, Unity Game Dev, AI/ML, UI/UX, and Automation. Build portfolio-ready projects and grow alongside developers in our active coding community.
+              Hands-on industry mentorship across <strong>10 specialized engineering tracks</strong>—covering Web Development, Python/Django, Android, Unity Game Dev, AI/ML, UI/UX, and Automation. Ship portfolio-grade projects alongside our developer community.
             </p>
 
             <div class="internship-highlights">
@@ -468,11 +481,11 @@
               </div>
               <div class="highlight-pill">
                 <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
-                <span>Real-World Projects</span>
+                <span>Production Projects</span>
               </div>
               <div class="highlight-pill">
                 <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                <span>Active Coding Community</span>
+                <span>Coding Community</span>
               </div>
             </div>
 
@@ -481,14 +494,13 @@
                 <span>Apply on Internship Portal</span>
                 <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
               </a>
-              <a href="https://chat.whatsapp.com/Ciu1yWO6JHSGAV91GqpOKN" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-lg">
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <a href="https://chat.whatsapp.com/Ciu1yWO6JHSGAV91GqpOKN" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">
                 <span>Join WhatsApp Community</span>
               </a>
             </div>
           </div>
 
-          <div class="internship-tracks-card" aria-label="Program overview">
+          <div class="internship-tracks-card" aria-label="Program tracks overview">
             <div class="tracks-header">
               <span class="tracks-count">10</span>
               <div>
@@ -498,7 +510,7 @@
             </div>
             <ul class="tracks-list">
               <li>Python &amp; Django Backend</li>
-              <li>Full-Stack Web Dev</li>
+              <li>Full-Stack Web Development</li>
               <li>Android App Development</li>
               <li>Unity 2D/3D Game Dev</li>
               <li>AI, ML &amp; Automation</li>
@@ -513,22 +525,24 @@
     <section class="section" id="contact" aria-labelledby="contact-heading">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">Start a Conversation</span>
-          <h2 id="contact-heading" class="section-title">Let's Build Something Remarkable</h2>
+          <div class="section-header-main">
+            <span class="section-tag">05 / Start a Project</span>
+            <h2 id="contact-heading" class="section-title">Let's Scope Your Next Build</h2>
+          </div>
           <p class="section-desc">
-            Have an idea for a web platform, Android app, AI tool, or Unity game? Tell us about your project or message us directly on WhatsApp for a fast response.
+            Share your requirements for a web platform, Android app, AI system, or Unity game—or message us directly on WhatsApp for a fast estimate.
           </p>
         </div>
 
         <div class="contact-grid">
           <!-- Direct Contact Details -->
           <div class="contact-info reveal">
-            <div class="contact-card glass-card">
-              <div class="contact-icon icon-cyan" aria-hidden="true">
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
               </div>
               <div class="contact-card-body">
-                <span class="contact-label">Email Us</span>
+                <span class="contact-label">Email</span>
                 <a href="mailto:contact@faizansoft.site" class="contact-value">contact@faizansoft.site</a>
                 <button type="button" class="copy-btn" id="copy-email-btn" data-copy="contact@faizansoft.site">
                   Copy email
@@ -536,7 +550,7 @@
               </div>
             </div>
 
-            <div class="contact-card glass-card">
+            <div class="contact-card">
               <div class="contact-icon icon-emerald" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
               </div>
@@ -547,20 +561,24 @@
               </div>
             </div>
 
-            <div class="contact-card glass-card">
-              <div class="contact-icon icon-indigo" aria-hidden="true">
+            <div class="contact-card">
+              <div class="contact-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
               </div>
               <div class="contact-card-body">
-                <span class="contact-label">Location</span>
+                <span class="contact-label">Headquarters</span>
                 <p class="contact-value">Bahawalpur, Punjab, Pakistan</p>
                 <span class="contact-sub">Serving clients worldwide</span>
               </div>
             </div>
 
-            <div class="contact-quick-box glass-card">
+            <div class="contact-quick-box">
               <h4>Quick Portals</h4>
               <div class="quick-portal-links">
+                <a href="careers.html">
+                  <span>We're Hiring — Client Hunters</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
                 <a href="https://internship.faizansoft.site" target="_blank" rel="noopener noreferrer">
                   <span>Internship Portal</span>
                   <span aria-hidden="true">&nearr;</span>
@@ -573,8 +591,8 @@
             </div>
           </div>
 
-          <!-- Project Inquiry Form (Web3Forms AJAX Ready) -->
-          <div class="contact-form-wrap glass-card reveal" style="--delay: 100ms;">
+          <!-- Project Inquiry Form (Web3Forms AJAX) -->
+          <div class="contact-form-wrap reveal" style="--delay: 80ms;">
             <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
               <input type="hidden" name="access_key" value="6da45c82-cd04-4501-9a4f-6873729ceeb8">
               <input type="hidden" name="subject" value="New Project Inquiry — FaizanSoft Labs">
@@ -614,7 +632,7 @@
                   <span class="btn-label">Send Project Inquiry</span>
                   <span class="btn-spinner" aria-hidden="true"></span>
                 </button>
-                <span class="form-note">Typical response time: under 24 hours</span>
+                <span class="form-note">AVG RESPONSE // &lt; 24 HOURS</span>
               </div>
 
               <!-- Inline Status Feedback -->
@@ -633,7 +651,7 @@
         <div class="footer-brand-col">
           <a href="#top" class="brand">
             <span class="brand-logo-wrap">
-              <img src="assets/logo.jpeg" alt="FaizanSoft Labs Logo" class="brand-logo" width="42" height="42">
+              <img src="assets/logo.jpeg" alt="FaizanSoft Labs Logo" class="brand-logo" width="36" height="36">
             </span>
             <span class="brand-text">
               <span class="brand-name">FaizanSoft Labs</span>
@@ -641,7 +659,7 @@
             </span>
           </a>
           <p class="footer-desc">
-            Building custom Web &amp; SaaS platforms, Android apps, AI automation tools, and Unity 2D/3D games from Bahawalpur, Pakistan for clients worldwide.
+            Engineering custom Web &amp; SaaS platforms, Android apps, AI automation tools, and Unity 2D/3D games from Bahawalpur, Pakistan for clients worldwide.
           </p>
         </div>
 
@@ -693,14 +711,14 @@
 
       <div class="footer-bottom">
         <p>&copy; 2026 FaizanSoft Labs. All rights reserved.</p>
-        <p class="footer-location">Bahawalpur, Punjab, Pakistan &middot; Serving Clients Worldwide</p>
+        <p class="footer-location">BAHAWALPUR, PK &middot; SERVING CLIENTS WORLDWIDE</p>
       </div>
     </div>
   </footer>
 
   <!-- Project Details Modal -->
   <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
-    <div class="modal-dialog glass-card" tabindex="-1">
+    <div class="modal-dialog" tabindex="-1">
       <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
       </button>
@@ -708,7 +726,7 @@
       <div class="modal-hero" id="modal-hero">
         <span class="modal-badge" id="modal-category"></span>
         <span class="modal-live-pill" id="modal-live-pill" hidden>
-          <span class="pulse-dot" aria-hidden="true"></span> Live Project
+          <span class="pulse-dot" aria-hidden="true"></span> Live Deployment
         </span>
       </div>
 
@@ -731,7 +749,7 @@
             <span>Open Live Project</span>
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
           </a>
-          <button type="button" id="modal-inquire-btn" class="btn btn-glass">
+          <button type="button" id="modal-inquire-btn" class="btn btn-outline">
             Build Something Similar
           </button>
         </div>
