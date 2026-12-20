@@ -333,7 +333,7 @@
         <div class="tag-row">${techTagsHtml}</div>
         <div class="project-actions">
           <button type="button" class="btn-details" data-project-id="${project.id}">
-            <span>View Specs</span>
+            <span>Case Study</span>
             <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </button>
           ${liveButtonHtml}
@@ -513,7 +513,37 @@
   });
 
   /* ========================================================================
-     5. Top Announcement Bar Dismiss, Header Scroll State & Mobile Menu
+     5. Interactive Horizontal Accordions (Services & Careers)
+     ======================================================================== */
+  document.querySelectorAll(".accordion-list").forEach((list) => {
+    const isSingleOpen = list.getAttribute("data-accordion") === "services";
+    const items = Array.from(list.querySelectorAll(".accordion-item"));
+
+    items.forEach((item) => {
+      const trigger = item.querySelector(".accordion-trigger");
+      if (!trigger) return;
+
+      trigger.addEventListener("click", () => {
+        const isCurrentlyOpen = item.classList.contains("is-open");
+
+        if (isSingleOpen && !isCurrentlyOpen) {
+          items.forEach((sibling) => {
+            if (sibling !== item) {
+              sibling.classList.remove("is-open");
+              const sibTrigger = sibling.querySelector(".accordion-trigger");
+              if (sibTrigger) sibTrigger.setAttribute("aria-expanded", "false");
+            }
+          });
+        }
+
+        item.classList.toggle("is-open", !isCurrentlyOpen);
+        trigger.setAttribute("aria-expanded", String(!isCurrentlyOpen));
+      });
+    });
+  });
+
+  /* ========================================================================
+     6. Top Announcement Bar Dismiss, Header Scroll State & Mobile Menu
      ======================================================================== */
   const announcementBar = document.getElementById("announcement-bar");
   const announcementDismiss = document.getElementById("announcement-dismiss");
