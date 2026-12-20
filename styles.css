@@ -2033,6 +2033,80 @@ a.contact-value:hover {
 }
 
 /* ==========================================================================
+   Floating We're Hiring Button (Stacked above WhatsApp on index.html)
+   ========================================================================== */
+.hiring-float {
+  position: fixed;
+  right: 1.5rem;
+  bottom: calc(1.5rem + 58px + 0.75rem);
+  z-index: 1200;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.6rem 1rem 0.6rem 0.85rem;
+  border-radius: var(--radius-pill);
+  background: rgba(9, 17, 34, 0.92);
+  border: 1px solid rgba(16, 185, 129, 0.45);
+  color: #f8fafc;
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow:
+    0 12px 28px -10px rgba(0, 0, 0, 0.75),
+    0 0 18px -6px rgba(16, 185, 129, 0.32);
+  transition: transform var(--transition), border-color var(--transition), background-color var(--transition), box-shadow var(--transition);
+}
+
+.hiring-float:hover,
+.hiring-float:focus-visible {
+  transform: translateY(-2px);
+  background: rgba(12, 24, 46, 0.96);
+  border-color: rgba(52, 211, 153, 0.78);
+  color: #ffffff;
+  box-shadow:
+    0 16px 32px -10px rgba(0, 0, 0, 0.82),
+    0 0 22px -4px rgba(16, 185, 129, 0.48);
+}
+
+.hiring-float-dot {
+  position: relative;
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  flex-shrink: 0;
+}
+
+.hiring-float-dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: rgba(16, 185, 129, 0.55);
+  animation: hiringFloatPulse 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes hiringFloatPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  70% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}
+
+/* ==========================================================================
    Floating WhatsApp Button
    ========================================================================== */
 .whatsapp-float {
@@ -2127,7 +2201,7 @@ a.contact-value:hover {
 .toast-container {
   position: fixed;
   right: 1.5rem;
-  bottom: 5.75rem;
+  bottom: 9.25rem;
   z-index: 2000;
   display: grid;
   gap: 0.65rem;
@@ -2532,6 +2606,14 @@ a.contact-value:hover {
     width: 100%;
   }
 
+  .hiring-float {
+    right: 1rem;
+    bottom: calc(1rem + 52px + 0.65rem);
+    padding: 0.5rem 0.85rem 0.5rem 0.72rem;
+    gap: 0.45rem;
+    font-size: 0.8rem;
+  }
+
   .whatsapp-float {
     right: 1rem;
     bottom: 1rem;
@@ -2553,7 +2635,7 @@ a.contact-value:hover {
 
   .toast-container {
     right: 1rem;
-    bottom: 5rem;
+    bottom: 8rem;
     max-width: calc(100vw - 2rem);
   }
 }
@@ -2570,6 +2652,11 @@ a.contact-value:hover {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .hiring-float-dot::after {
+    animation: none;
+    opacity: 0;
   }
 
   .js-enhanced .reveal {
