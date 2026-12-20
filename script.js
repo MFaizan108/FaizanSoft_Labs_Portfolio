@@ -558,21 +558,22 @@
     });
 
     window.addEventListener("resize", () => {
-      if (window.innerWidth > 860 && mobileMenu.classList.contains("open")) {
+      if (window.innerWidth > 960 && mobileMenu.classList.contains("open")) {
         closeMobileMenu();
       }
     });
   }
 
-  // Highlight active section in navbar
+  // Highlight active section in navbar (only for in-page hash links)
+  const hashNavLinks = navLinks.filter((link) => (link.getAttribute("href") || "").startsWith("#"));
   const observedSections = Array.from(document.querySelectorAll("main section[id]"));
-  if ("IntersectionObserver" in window && observedSections.length > 0) {
+  if ("IntersectionObserver" in window && observedSections.length > 0 && hashNavLinks.length > 0) {
     const sectionObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
           const id = entry.target.getAttribute("id");
-          navLinks.forEach((link) => {
+          hashNavLinks.forEach((link) => {
             link.classList.toggle("active", link.getAttribute("href") === `#${id}`);
           });
         });
@@ -640,6 +641,10 @@
   const contactForm = document.getElementById("contact-form");
   const submitBtn = document.getElementById("form-submit-btn");
   const submitBtnLabel = submitBtn ? submitBtn.querySelector(".btn-label") : null;
+  const defaultSubmitLabel = submitBtnLabel ? submitBtnLabel.textContent.trim() : "Send Project Inquiry";
+  const loadingSubmitLabel =
+    (submitBtn && submitBtn.getAttribute("data-loading-label")) || "Sending Inquiry...";
+  const isCareersForm = Boolean(contactForm && contactForm.dataset.formType === "careers");
   const formStatus = document.getElementById("form-status");
 
   function showInlineStatus(type, htmlContent) {
@@ -654,7 +659,7 @@
     submitBtn.disabled = isLoading;
     submitBtn.classList.toggle("loading", isLoading);
     if (submitBtnLabel) {
-      submitBtnLabel.textContent = isLoading ? "Sending Inquiry..." : "Send Project Inquiry";
+      submitBtnLabel.textContent = isLoading ? loadingSubmitLabel : defaultSubmitLabel;
     }
   }
 
@@ -701,7 +706,9 @@
         firstInvalid.focus();
         showInlineStatus(
           "error",
-          "Please complete all required fields (valid email and at least 10 characters in project details)."
+          isCareersForm
+            ? "Please complete all required fields (valid email and at least 10 characters about your background)."
+            : "Please complete all required fields (valid email and at least 10 characters in project details)."
         );
         showToast("Please check the highlighted form fields.", "error");
         return;
@@ -711,10 +718,12 @@
       const accessKey = String(formData.get("access_key") || "").trim();
 
       // Build direct WhatsApp & Email handoff URLs using entered values
-      const summaryText = `Hello FaizanSoft Labs!\nName: ${name}\nEmail: ${email}\nService: ${service}\nProject Details: ${message}`;
+      const summaryText = isCareersForm
+        ? `Hello FaizanSoft Labs!\nName: ${name}\nEmail: ${email}\nRole: ${service}\nDetails: ${message}`
+        : `Hello FaizanSoft Labs!\nName: ${name}\nEmail: ${email}\nService: ${service}\nProject Details: ${message}`;
       const waUrl = `https://wa.me/923411581043?text=${encodeURIComponent(summaryText)}`;
       const mailtoUrl = `mailto:contact@faizansoft.site?subject=${encodeURIComponent(
-        `Project Inquiry: ${service} — ${name}`
+        isCareersForm ? `${service} — ${name}` : `Project Inquiry: ${service} — ${name}`
       )}&body=${encodeURIComponent(summaryText)}`;
 
       if (!accessKey) {
@@ -756,9 +765,16 @@
         if (response.ok && result.success) {
           showInlineStatus(
             "success",
-            "<strong>Thank you!</strong> Your project inquiry has been sent to FaizanSoft Labs. We will respond within 24 hours."
+            isCareersForm
+              ? "<strong>Application received!</strong> Thank you for applying as a Client Hunter at FaizanSoft Labs. We will review and respond within 24 hours."
+              : "<strong>Thank you!</strong> Your project inquiry has been sent to FaizanSoft Labs. We will respond within 24 hours."
           );
-          showToast("Inquiry sent successfully! We'll be in touch soon.", "success");
+          showToast(
+            isCareersForm
+              ? "Application sent successfully! We'll be in touch soon."
+              : "Inquiry sent successfully! We'll be in touch soon.",
+            "success"
+          );
           contactForm.reset();
         } else {
           throw new Error(result.message || "Submission failed");
