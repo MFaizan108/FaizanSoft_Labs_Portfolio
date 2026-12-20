@@ -88,7 +88,7 @@
       icon: ICONS.store,
       metric: "Multi-Vendor Marketplace",
       shortDesc: "Multi-vendor Django e-commerce marketplace with storefront management, cart checkout, and order tracking.",
-      fullDesc: "FaizanMart is a scalable multi-vendor e-commerce platform built with Django, enabling independent sellers to manage catalogs, track orders, and process customer checkouts within a unified modern shopping experience.",
+      fullDesc: "FaizanMart is a multi-vendor e-commerce platform built with Django, letting independent sellers manage catalogs, track orders, and process customer checkouts within one clean storefront.",
       highlights: [
         "Dedicated vendor onboarding, product inventory & commission workflows",
         "Searchable catalog with category filtering, cart & order lifecycle",
@@ -111,7 +111,7 @@
       fullDesc: "Designed to streamline clinical intake, this system pairs AI-assisted symptom triage with structured doctor appointment booking and centralized laboratory report tracking for patients and healthcare providers.",
       highlights: [
         "AI-assisted preliminary symptom triage and priority categorization",
-        "Seamless doctor slot booking, queue updates & appointment history",
+        "Direct doctor slot booking, queue updates & appointment history",
         "Digital lab report upload, verification & patient portal access",
         "Role-based workflows for patients, doctors, and clinic staff"
       ],
@@ -293,19 +293,19 @@
     });
   }
 
-  function createProjectCard(project, canonicalIndex) {
-    const card = document.createElement("article");
-    card.className = "project-card";
-    card.dataset.id = project.id;
+  const FLAGSHIP_IDS = ["clarix", "zynbox", "gsms", "faizanmart", "tamelands"];
 
-    const indexLabel = String(canonicalIndex + 1).padStart(2, "0");
+  function createFlagshipRow(project, rowIndex) {
+    const row = document.createElement("article");
+    row.className = `flagship-row${rowIndex % 2 === 1 ? " is-reversed" : ""}`;
+    row.dataset.id = project.id;
 
-    const liveBadgeHtml = project.liveUrl
-      ? `<span class="live-badge"><span class="dot" aria-hidden="true"></span>Live</span>`
+    const livePillHtml = project.liveUrl
+      ? `<span class="live-pill"><span class="live-pill-dot" aria-hidden="true"></span>Live</span>`
       : "";
 
     const liveButtonHtml = project.liveUrl
-      ? `<a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn-live" aria-label="Open ${project.title} live site">Live &nearr;</a>`
+      ? `<a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn-live" aria-label="Open ${project.title} live site">Visit live &nearr;</a>`
       : "";
 
     const techTagsHtml = project.tech
@@ -313,35 +313,59 @@
       .map((t) => `<span class="tech-tag">${t}</span>`)
       .join("");
 
-    card.innerHTML = `
-      <div class="project-banner ${project.theme}">
-        <div class="project-banner-top">
-          <div class="project-index-group">
-            <span class="project-index">${indexLabel}</span>
-            <span class="project-category-badge">${project.badge}</span>
-          </div>
-          ${liveBadgeHtml}
+    row.innerHTML = `
+      <div class="flagship-specimen">
+        <div class="specimen-top">
+          <span class="specimen-category">${project.badge}</span>
+          ${livePillHtml}
         </div>
-        <div class="project-banner-visual">
-          <span class="project-metric-pill">${project.metric}</span>
-          <span class="project-banner-icon" aria-hidden="true">${project.icon}</span>
+        <div class="specimen-bottom">
+          <span class="specimen-metric">${project.metric}</span>
+          <span class="specimen-icon" aria-hidden="true">${project.icon}</span>
         </div>
       </div>
-      <div class="project-body">
-        <h3 class="project-title">${project.title}</h3>
-        <p class="project-desc">${project.shortDesc}</p>
+      <div class="flagship-content">
+        <h3 class="flagship-title">${project.title}</h3>
+        <p class="flagship-desc">${project.shortDesc}</p>
         <div class="tag-row">${techTagsHtml}</div>
         <div class="project-actions">
           <button type="button" class="btn-details" data-project-id="${project.id}">
-            <span>Case Study</span>
-            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            <span>Inspect details</span>
+            <span aria-hidden="true">&rarr;</span>
           </button>
           ${liveButtonHtml}
         </div>
       </div>
     `;
 
-    return card;
+    return row;
+  }
+
+  function createCompactRow(project) {
+    const row = document.createElement("article");
+    row.className = "compact-row";
+    row.dataset.id = project.id;
+
+    const liveButtonHtml = project.liveUrl
+      ? `<a href="${project.liveUrl}" target="_blank" rel="noopener noreferrer" class="btn-live" aria-label="Open ${project.title} live site">Live &nearr;</a>`
+      : "";
+
+    row.innerHTML = `
+      <div class="compact-row-main">
+        <h3 class="compact-title">${project.title}</h3>
+        <span class="compact-category">${project.badge} &middot; ${project.metric}</span>
+      </div>
+      <p class="compact-desc">${project.shortDesc}</p>
+      <div class="compact-row-actions">
+        <button type="button" class="btn-details" data-project-id="${project.id}">
+          <span>Details</span>
+          <span aria-hidden="true">&rarr;</span>
+        </button>
+        ${liveButtonHtml}
+      </div>
+    `;
+
+    return row;
   }
 
   function renderPortfolio(filter = "all") {
@@ -352,12 +376,43 @@
         ? PROJECTS
         : PROJECTS.filter((project) => project.categories.includes(filter));
 
+    const flagships = FLAGSHIP_IDS
+      .map((id) => filtered.find((project) => project.id === id))
+      .filter(Boolean);
+    const remaining = filtered.filter((project) => !FLAGSHIP_IDS.includes(project.id));
+
     portfolioGrid.innerHTML = "";
     const fragment = document.createDocumentFragment();
-    filtered.forEach((project) => {
-      const canonicalIndex = PROJECTS.indexOf(project);
-      fragment.appendChild(createProjectCard(project, canonicalIndex));
-    });
+
+    if (flagships.length > 0) {
+      const flagshipList = document.createElement("div");
+      flagshipList.className = "flagship-list";
+      flagships.forEach((project, idx) => {
+        flagshipList.appendChild(createFlagshipRow(project, idx));
+      });
+      fragment.appendChild(flagshipList);
+    }
+
+    if (remaining.length > 0) {
+      const compactBlock = document.createElement("div");
+      compactBlock.className = "compact-work-block";
+
+      if (flagships.length > 0) {
+        const heading = document.createElement("h3");
+        heading.className = "compact-work-heading";
+        heading.textContent = "More shipped work";
+        compactBlock.appendChild(heading);
+      }
+
+      const compactList = document.createElement("div");
+      compactList.className = "compact-list";
+      remaining.forEach((project) => {
+        compactList.appendChild(createCompactRow(project));
+      });
+      compactBlock.appendChild(compactList);
+      fragment.appendChild(compactBlock);
+    }
+
     portfolioGrid.appendChild(fragment);
   }
 
@@ -543,35 +598,8 @@
   });
 
   /* ========================================================================
-     6. Top Announcement Bar Dismiss, Header Scroll State & Mobile Menu
+     6. Header Scroll State & Mobile Menu
      ======================================================================== */
-  const announcementBar = document.getElementById("announcement-bar");
-  const announcementDismiss = document.getElementById("announcement-dismiss");
-  const ANNOUNCEMENT_KEY = "fsl_hiring_bar_dismissed";
-
-  if (announcementBar) {
-    try {
-      if (window.sessionStorage && window.sessionStorage.getItem(ANNOUNCEMENT_KEY) === "1") {
-        announcementBar.hidden = true;
-      }
-    } catch {
-      // Ignore storage access errors in restricted browsing modes
-    }
-
-    if (announcementDismiss) {
-      announcementDismiss.addEventListener("click", () => {
-        announcementBar.hidden = true;
-        try {
-          if (window.sessionStorage) {
-            window.sessionStorage.setItem(ANNOUNCEMENT_KEY, "1");
-          }
-        } catch {
-          // Ignore storage access errors
-        }
-      });
-    }
-  }
-
   const siteHeader = document.querySelector(".site-header");
   const menuToggle = document.getElementById("menu-toggle");
   const mobileMenu = document.getElementById("mobile-menu");
@@ -618,7 +646,7 @@
     });
 
     window.addEventListener("resize", () => {
-      if (window.innerWidth > 960 && mobileMenu.classList.contains("open")) {
+      if (window.innerWidth > 860 && mobileMenu.classList.contains("open")) {
         closeMobileMenu();
       }
     });

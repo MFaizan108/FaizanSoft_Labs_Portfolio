@@ -15,7 +15,7 @@
   <meta property="og:url" content="https://faizansoft.site/">
   <meta property="og:site_name" content="FaizanSoft Labs">
   <meta property="og:title" content="FaizanSoft Labs — Custom Web, Android, AI &amp; Unity Game Development">
-  <meta property="og:description" content="Engineering high-impact Web &amp; SaaS platforms, Android apps, AI automation tools, and Unity 2D/3D games for clients worldwide.">
+  <meta property="og:description" content="Custom Django &amp; SaaS platforms, Android apps, AI automation tools, and Unity 2D/3D games built by FaizanSoft Labs.">
   <meta property="og:image" content="https://faizansoft.site/assets/logo.jpeg">
   <meta property="og:image:alt" content="FaizanSoft Labs — Software &amp; Game Development Studio Logo">
   <meta name="twitter:card" content="summary_large_image">
@@ -23,7 +23,7 @@
   <meta name="twitter:description" content="Custom Web, Android, AI, and Unity 2D/3D Game Development studio serving clients worldwide.">
   <meta name="twitter:image" content="https://faizansoft.site/assets/logo.jpeg">
   <meta name="twitter:image:alt" content="FaizanSoft Labs — Software &amp; Game Development Studio Logo">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#F3EFE7">
 
   <!-- Favicon -->
   <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -34,7 +34,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css">
@@ -67,49 +67,25 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Top Hiring Announcement Bar -->
-  <div class="announcement-bar" id="announcement-bar" role="region" aria-label="Hiring announcement">
-    <div class="container announcement-inner">
-      <div class="announcement-content">
-        <span class="hiring-dot" aria-hidden="true"></span>
-        <span class="announcement-text">
-          <strong>WE'RE HIRING</strong> &middot; Commission-Based Client Hunters (Remote, Flexible Hours) &mdash;
-        </span>
-        <a href="careers.html" class="announcement-link">Apply Now &rarr;</a>
-      </div>
-      <button
-        type="button"
-        class="announcement-dismiss"
-        id="announcement-dismiss"
-        aria-label="Dismiss announcement bar"
-      >&times;</button>
-    </div>
-  </div>
-
-  <!-- Navigation -->
+  <!-- Slim Navigation -->
   <header class="site-header" id="top">
     <nav class="navbar container" aria-label="Primary navigation">
       <a href="#top" class="brand" aria-label="FaizanSoft Labs Home">
         <span class="brand-logo-wrap">
-          <img src="assets/logo.jpeg" alt="FaizanSoft Labs Logo" class="brand-logo" width="34" height="34">
+          <img src="assets/logo.jpeg" alt="FaizanSoft Labs Logo" class="brand-logo" width="32" height="32">
         </span>
-        <span class="brand-text">
-          <span class="brand-name">FaizanSoft Labs</span>
-          <span class="brand-sub">Software &amp; Game Studio</span>
-        </span>
+        <span class="brand-name">FaizanSoft Labs</span>
       </a>
 
       <ul class="nav-links" id="nav-links">
-        <li><a href="#services" class="nav-link">Services</a></li>
         <li><a href="#portfolio" class="nav-link">Work</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
         <li><a href="#process" class="nav-link">Process</a></li>
-        <li><a href="#internship" class="nav-link">Internship</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
-        <li><a href="careers.html" class="nav-link nav-link-hiring"><span class="hiring-dot" aria-hidden="true"></span>We're Hiring</a></li>
       </ul>
 
       <div class="nav-actions">
-        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Start a Project</a>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Start a project</a>
         <button
           type="button"
           class="menu-toggle"
@@ -129,15 +105,13 @@
     <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
       <div class="mobile-menu-inner container">
         <ul class="mobile-nav-links">
-          <li><a href="#services" class="mobile-nav-link">Services</a></li>
           <li><a href="#portfolio" class="mobile-nav-link">Work</a></li>
+          <li><a href="#services" class="mobile-nav-link">Services</a></li>
           <li><a href="#process" class="mobile-nav-link">Process</a></li>
-          <li><a href="#internship" class="mobile-nav-link">Internship</a></li>
           <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
-          <li><a href="careers.html" class="mobile-nav-link"><span>We're Hiring</span><span class="footer-hiring-tag">Client Hunter</span></a></li>
         </ul>
         <div class="mobile-menu-actions">
-          <a href="#contact" class="btn btn-primary btn-block mobile-nav-link">Start a Project</a>
+          <a href="#contact" class="btn btn-primary btn-block mobile-nav-link">Start a project</a>
           <a href="https://wa.me/923411581043?text=Hello%20FaizanSoft%20Labs%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-block">Chat on WhatsApp</a>
         </div>
       </div>
@@ -145,242 +119,48 @@
   </header>
 
   <main id="main-content">
-    <!-- R/GA Monumental Pitch-Black Hero -->
-    <section class="hero band-dark" aria-labelledby="hero-heading">
-      <div class="container hero-inner">
-        <div class="hero-top reveal">
-          <p class="hero-eyebrow">FaizanSoft Labs &middot; Bahawalpur / Worldwide</p>
+    <!-- Asymmetric Editorial Hero -->
+    <section class="hero section" aria-labelledby="hero-heading">
+      <div class="container hero-asymmetric">
+        <div class="reveal">
           <h1 id="hero-heading" class="hero-title">
-            <span class="line">WE BUILD</span>
-            <span class="line">WEB, AI &amp; GAMES</span>
-            <span class="line">FOR GLOBAL BRANDS<span class="accent-dot">.</span></span>
+            We build software and games that people actually <em>finish using.</em>
           </h1>
-        </div>
 
-        <div class="hero-bottom-bar reveal" style="--delay: 80ms;">
           <p class="hero-subtitle">
-            FaizanSoft Labs engineers custom Django &amp; SaaS platforms, Android apps, AI automation, and Unity 6 games.
+            FaizanSoft Labs is an independent software and game studio based in Bahawalpur. We work with founders, store owners, and small teams to ship Django platforms, Android apps, practical AI tools, and Unity 6 games.
           </p>
+
           <div class="hero-actions">
-            <a href="#portfolio" class="btn btn-primary btn-lg">
-              <span>View Our Work</span>
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </a>
-            <a href="#contact" class="btn btn-outline btn-lg">
-              <span>Start a Project</span>
+            <a href="#contact" class="btn btn-primary btn-lg">Start a project</a>
+            <a href="#portfolio" class="text-link">
+              <span>See our work</span>
+              <span aria-hidden="true">&rarr;</span>
             </a>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- EPAM-Style Giant Metrics Strip (Crisp Off-White #F5F5F7) -->
-    <section class="metrics-band band-offwhite" aria-label="Studio performance metrics">
-      <div class="container">
-        <div class="metrics-grid reveal">
-          <div class="metric-block">
-            <span class="metric-number">11+</span>
-            <span class="metric-title">Shipped Products</span>
-            <span class="metric-sub">Web, AI &amp; Games</span>
-          </div>
-
-          <div class="metric-block">
-            <span class="metric-number">4</span>
-            <span class="metric-title">Core Disciplines</span>
-            <span class="metric-sub">Web &middot; Android &middot; AI &middot; Unity 6</span>
-          </div>
-
-          <div class="metric-block">
-            <span class="metric-number">10</span>
-            <span class="metric-title">Internship Tracks</span>
-            <span class="metric-sub"><a href="https://internship.faizansoft.site" target="_blank" rel="noopener noreferrer">internship.faizansoft.site</a></span>
-          </div>
-
-          <div class="metric-block">
-            <span class="metric-number">24/7</span>
-            <span class="metric-title">Global Delivery</span>
-            <span class="metric-sub">UK &middot; US &middot; EU &middot; PK</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Services: R/GA Interactive Horizontal Accordion Rows (Pure White #FFFFFF) -->
-    <section class="section band-light" id="services" aria-labelledby="services-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <div>
-            <span class="section-tag">01 / Capabilities</span>
-            <h2 id="services-heading" class="section-title">What We Engineer<span class="accent-dot">.</span></h2>
-          </div>
-          <p class="section-desc">
-            Four focused technical practices designed to take digital products from architectural blueprint to global production.
+        <aside class="hero-aside reveal" style="--delay: 80ms;" aria-label="Studio note">
+          <p class="hero-aside-note">
+            <strong>Direct engineering, no hand-off layers.</strong> The people scoping your architecture are the same people writing the Django models, C# gameplay code, and cloud deployment scripts.
           </p>
-        </div>
-
-        <div class="accordion-list reveal" data-accordion="services">
-          <!-- Row 01 -->
-          <div class="accordion-item is-open">
-            <button
-              type="button"
-              class="accordion-trigger"
-              aria-expanded="true"
-              aria-controls="service-panel-01"
-              id="service-trigger-01"
-            >
-              <span class="accordion-num">01</span>
-              <span class="accordion-title">Web Development &amp; SaaS</span>
-              <span class="accordion-icon" aria-hidden="true"></span>
-            </button>
-            <div class="accordion-panel" id="service-panel-01" role="region" aria-labelledby="service-trigger-01">
-              <div class="accordion-panel-inner">
-                <div class="accordion-body">
-                  <p class="accordion-desc">
-                    Production web applications, multi-tenant SaaS platforms, full-scale retail ERPs, and multi-vendor e-commerce marketplaces engineered with Python, Django, React, and clean REST APIs.
-                  </p>
-                  <div class="accordion-details">
-                    <ul class="accordion-bullets">
-                      <li>Python, Django &amp; DRF REST API architecture</li>
-                      <li>Custom ERP platforms (multi-app, RBAC, relational modeling)</li>
-                      <li>Multi-vendor e-commerce, checkout, payments &amp; cloud hosting</li>
-                    </ul>
-                    <div class="tag-row">
-                      <span class="tech-tag">Python</span>
-                      <span class="tech-tag">Django</span>
-                      <span class="tech-tag">REST APIs</span>
-                      <span class="tech-tag">React</span>
-                      <span class="tech-tag">PostgreSQL</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Row 02 -->
-          <div class="accordion-item">
-            <button
-              type="button"
-              class="accordion-trigger"
-              aria-expanded="false"
-              aria-controls="service-panel-02"
-              id="service-trigger-02"
-            >
-              <span class="accordion-num">02</span>
-              <span class="accordion-title">Mobile App Development</span>
-              <span class="accordion-icon" aria-hidden="true"></span>
-            </button>
-            <div class="accordion-panel" id="service-panel-02" role="region" aria-labelledby="service-trigger-02">
-              <div class="accordion-panel-inner">
-                <div class="accordion-body">
-                  <p class="accordion-desc">
-                    Custom Android applications designed with clear native interfaces, responsive performance, offline resilience, and seamless real-time cloud backend integration.
-                  </p>
-                  <div class="accordion-details">
-                    <ul class="accordion-bullets">
-                      <li>Custom Android UI/UX &amp; modular app architecture</li>
-                      <li>Real-time REST API &amp; Firebase cloud sync</li>
-                      <li>Device profiling, testing &amp; Play Store launch readiness</li>
-                    </ul>
-                    <div class="tag-row">
-                      <span class="tech-tag">Android</span>
-                      <span class="tech-tag">Kotlin / Java</span>
-                      <span class="tech-tag">REST APIs</span>
-                      <span class="tech-tag">Firebase</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Row 03 -->
-          <div class="accordion-item">
-            <button
-              type="button"
-              class="accordion-trigger"
-              aria-expanded="false"
-              aria-controls="service-panel-03"
-              id="service-trigger-03"
-            >
-              <span class="accordion-num">03</span>
-              <span class="accordion-title">Unity 6 Game Development</span>
-              <span class="accordion-icon" aria-hidden="true"></span>
-            </button>
-            <div class="accordion-panel" id="service-panel-03" role="region" aria-labelledby="service-trigger-03">
-              <div class="accordion-panel-inner">
-                <div class="accordion-body">
-                  <p class="accordion-desc">
-                    Engaging 2D and 3D games for mobile and PC built in Unity 6, combining crisp URP &amp; PBR rendering, custom physics, tactical AI loops, and ergonomic mobile touch controls.
-                  </p>
-                  <div class="accordion-details">
-                    <ul class="accordion-bullets">
-                      <li>Unity 6 (2D &amp; 3D) with URP &amp; PBR material pipelines</li>
-                      <li>Custom physics, first-person viewmodels &amp; progression loops</li>
-                      <li>Mobile touch controls &amp; 60 FPS frame-rate optimization</li>
-                    </ul>
-                    <div class="tag-row">
-                      <span class="tech-tag">Unity 6</span>
-                      <span class="tech-tag">C#</span>
-                      <span class="tech-tag">URP / PBR</span>
-                      <span class="tech-tag">Mobile &amp; PC</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Row 04 -->
-          <div class="accordion-item">
-            <button
-              type="button"
-              class="accordion-trigger"
-              aria-expanded="false"
-              aria-controls="service-panel-04"
-              id="service-trigger-04"
-            >
-              <span class="accordion-num">04</span>
-              <span class="accordion-title">AI &amp; Automation Tools</span>
-              <span class="accordion-icon" aria-hidden="true"></span>
-            </button>
-            <div class="accordion-panel" id="service-panel-04" role="region" aria-labelledby="service-trigger-04">
-              <div class="accordion-panel-inner">
-                <div class="accordion-body">
-                  <p class="accordion-desc">
-                    Browser-based AI restoration products powered by GFPGAN, Real-ESRGAN, and custom WebGL shaders, plus fault-tolerant cloud automation pipelines and triage systems.
-                  </p>
-                  <div class="accordion-details">
-                    <ul class="accordion-bullets">
-                      <li>Browser-based AI vision (GFPGAN, Real-ESRGAN) &amp; WebGL shaders</li>
-                      <li>Headless 24/7 cloud-deployed automation pipelines &amp; queues</li>
-                      <li>AI-assisted healthcare triage, bots &amp; workflow orchestration</li>
-                    </ul>
-                    <div class="tag-row">
-                      <span class="tech-tag">GFPGAN</span>
-                      <span class="tech-tag">Real-ESRGAN</span>
-                      <span class="tech-tag">WebGL</span>
-                      <span class="tech-tag">Cloud Pipelines</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+          <p class="hero-aside-meta">
+            Bahawalpur, Pakistan &middot; Working with teams across the UK, US, EU, Middle East, and Pakistan.
+          </p>
+        </aside>
       </div>
     </section>
 
-    <!-- Selected Work / Portfolio: Editorial Mosaic Grid (Pitch-Black #000000) -->
-    <section class="section band-dark" id="portfolio" aria-labelledby="portfolio-heading">
+    <!-- Selected Work / Portfolio (Asymmetric Flagship Rows + Compact List) -->
+    <section class="section" id="portfolio" aria-labelledby="portfolio-heading">
       <div class="container">
-        <div class="section-header reveal">
+        <div class="section-head-row reveal">
           <div>
-            <span class="section-tag">02 / Selected Work</span>
-            <h2 id="portfolio-heading" class="section-title">Shipped Products<span class="accent-dot">.</span></h2>
+            <span class="section-kicker">Selected work</span>
+            <h2 id="portfolio-heading" class="section-title">Things we've <em>shipped</em></h2>
           </div>
           <p class="section-desc">
-            Eleven engineered platforms, AI utilities, automation pipelines, and Unity 3D games. Select any case study for architecture specs or open live deployments directly.
+            Five flagship builds in detail, followed by six focused tools, automation pipelines, and mobile games. Click any project to read the full breakdown.
           </p>
         </div>
 
@@ -399,116 +179,291 @@
               Games <span class="filter-count" data-count="games">3</span>
             </button>
           </div>
-          <span class="portfolio-hint">INDEX 01&ndash;11</span>
         </div>
 
-        <!-- Portfolio Grid (Populated by script.js) -->
-        <div class="portfolio-grid" id="portfolio-grid" aria-live="polite"></div>
+        <!-- Populated dynamically by script.js with alternating flagship rows + compact list -->
+        <div id="portfolio-grid" aria-live="polite"></div>
 
         <noscript>
-          <p class="noscript-note">Enable JavaScript to use interactive category filters and project detail modals.</p>
+          <p class="noscript-note">Enable JavaScript to browse project filters and open full project specifications.</p>
         </noscript>
       </div>
     </section>
 
-    <!-- Process: 4-Column Editorial Band (Crisp Off-White #F5F5F7) -->
-    <section class="section band-offwhite" id="process" aria-labelledby="process-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <div>
-            <span class="section-tag">03 / Methodology</span>
-            <h2 id="process-heading" class="section-title">How We Deliver<span class="accent-dot">.</span></h2>
-          </div>
+    <!-- Services (Sticky Left Intro + Right Expandable Rows) -->
+    <section class="section" id="services" aria-labelledby="services-heading">
+      <div class="container two-col-sticky">
+        <div class="sticky-intro reveal">
+          <span class="section-kicker">Services</span>
+          <h2 id="services-heading" class="section-title">What we <em>actually build</em></h2>
           <p class="section-desc">
-            A structured, milestone-driven workflow designed for clarity, weekly shipping velocity, and production reliability.
+            Four focused practices. We stick to stacks we know deeply so your product stays fast, readable, and straightforward to maintain long after launch.
+          </p>
+          <a href="#contact" class="text-link">
+            <span>Ask about a project</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+
+        <div class="accordion-list reveal" data-accordion="services">
+          <!-- Service 1 -->
+          <div class="accordion-item is-open">
+            <button
+              type="button"
+              class="accordion-trigger"
+              aria-expanded="true"
+              aria-controls="service-panel-01"
+              id="service-trigger-01"
+            >
+              <span class="accordion-heading-group">
+                <span class="accordion-title">Web &amp; SaaS</span>
+                <span class="accordion-summary">Custom Django platforms, retail ERPs, and multi-vendor marketplaces built on clean relational data.</span>
+              </span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel" id="service-panel-01" role="region" aria-labelledby="service-trigger-01">
+              <div class="accordion-panel-inner">
+                <div class="accordion-body">
+                  <ul class="accordion-bullets">
+                    <li>Python, Django, and DRF REST API backends with clear role permissions</li>
+                    <li>Inventory, POS, accounting, and custom ERP workflows tailored to real operations</li>
+                    <li>Responsive storefronts, checkout flows, and Linux cloud deployments</li>
+                  </ul>
+                  <div class="tag-row">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Django</span>
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">REST APIs</span>
+                    <span class="tech-tag">PostgreSQL</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="accordion-item">
+            <button
+              type="button"
+              class="accordion-trigger"
+              aria-expanded="false"
+              aria-controls="service-panel-02"
+              id="service-trigger-02"
+            >
+              <span class="accordion-heading-group">
+                <span class="accordion-title">Android Apps</span>
+                <span class="accordion-summary">Native Android apps with calm interfaces, offline resilience, and dependable cloud backends.</span>
+              </span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel" id="service-panel-02" role="region" aria-labelledby="service-trigger-02">
+              <div class="accordion-panel-inner">
+                <div class="accordion-body">
+                  <ul class="accordion-bullets">
+                    <li>Custom Android UI architecture tested across everyday mid-range phones</li>
+                    <li>Live REST API and Firebase cloud sync with sensible offline fallbacks</li>
+                    <li>Release packaging, profiling, and Play Store submission prep</li>
+                  </ul>
+                  <div class="tag-row">
+                    <span class="tech-tag">Android</span>
+                    <span class="tech-tag">Kotlin</span>
+                    <span class="tech-tag">Java</span>
+                    <span class="tech-tag">Firebase</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="accordion-item">
+            <button
+              type="button"
+              class="accordion-trigger"
+              aria-expanded="false"
+              aria-controls="service-panel-03"
+              id="service-trigger-03"
+            >
+              <span class="accordion-heading-group">
+                <span class="accordion-title">Unity 6 Games</span>
+                <span class="accordion-summary">2D and 3D mobile and PC games built in Unity 6 with URP visuals, tactile physics, and crisp touch controls.</span>
+              </span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel" id="service-panel-03" role="region" aria-labelledby="service-trigger-03">
+              <div class="accordion-panel-inner">
+                <div class="accordion-body">
+                  <ul class="accordion-bullets">
+                    <li>Unity 6 2D/3D prototypes and full builds using URP and PBR materials</li>
+                    <li>First-person controllers, strategy AI, and level progression systems</li>
+                    <li>Mobile touch ergonomics and steady 60 FPS frame-time budgets</li>
+                  </ul>
+                  <div class="tag-row">
+                    <span class="tech-tag">Unity 6</span>
+                    <span class="tech-tag">C#</span>
+                    <span class="tech-tag">URP</span>
+                    <span class="tech-tag">PBR</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="accordion-item">
+            <button
+              type="button"
+              class="accordion-trigger"
+              aria-expanded="false"
+              aria-controls="service-panel-04"
+              id="service-trigger-04"
+            >
+              <span class="accordion-heading-group">
+                <span class="accordion-title">AI &amp; Automation</span>
+                <span class="accordion-summary">Browser-based AI restoration tools, triage assistants, and quiet cloud pipelines that handle repetitive work.</span>
+              </span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion-panel" id="service-panel-04" role="region" aria-labelledby="service-trigger-04">
+              <div class="accordion-panel-inner">
+                <div class="accordion-body">
+                  <ul class="accordion-bullets">
+                    <li>Image restoration and upscaling using GFPGAN, Real-ESRGAN, and WebGL shaders</li>
+                    <li>Headless cloud automation pipelines with retries, queues, and audit logs</li>
+                    <li>Custom intake triage tools and operational bots built around your workflow</li>
+                  </ul>
+                  <div class="tag-row">
+                    <span class="tech-tag">GFPGAN</span>
+                    <span class="tech-tag">Real-ESRGAN</span>
+                    <span class="tech-tag">WebGL</span>
+                    <span class="tech-tag">Python</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How We Work (Single Vertical Editorial Timeline) -->
+    <section class="section" id="process" aria-labelledby="process-heading">
+      <div class="container two-col-sticky">
+        <div class="sticky-intro reveal">
+          <span class="section-kicker">How we work</span>
+          <h2 id="process-heading" class="section-title">Calm steps from <em>sketch to launch</em></h2>
+          <p class="section-desc">
+            No mystery sprints or inflated timelines. Every project follows four straightforward stages with real builds you can test along the way.
           </p>
         </div>
 
-        <div class="process-grid">
-          <article class="process-card reveal">
-            <span class="process-step-num">01</span>
-            <h3>Discovery</h3>
+        <div class="vertical-timeline reveal">
+          <article class="timeline-step">
+            <span class="timeline-phase">First week</span>
+            <h3>Discovery &amp; written scope</h3>
             <p>
-              We define business goals, technical constraints, and user journeys into a clear architecture scope, milestone schedule, and fixed estimate.
+              We listen to what you are trying to solve, push back on unnecessary complexity, and write down a clear scope covering screens, data models, milestones, and fixed pricing.
             </p>
           </article>
 
-          <article class="process-card reveal" style="--delay: 70ms;">
-            <span class="process-step-num">02</span>
-            <h3>Architecture</h3>
+          <article class="timeline-step">
+            <span class="timeline-phase">Before heavy code</span>
+            <h3>Architecture &amp; working prototype</h3>
             <p>
-              We craft relational schemas, API specs, interactive UI prototypes, or playable Unity greyboxes to validate every core flow early.
+              We sketch the database schema, API contracts, interface flow, or playable Unity greybox first so you can click through the core experience while changes are still cheap.
             </p>
           </article>
 
-          <article class="process-card reveal" style="--delay: 140ms;">
-            <span class="process-step-num">03</span>
-            <h3>Build &amp; QA</h3>
+          <article class="timeline-step">
+            <span class="timeline-phase">Iterative sprints</span>
+            <h3>Build, test &amp; weekly demos</h3>
             <p>
-              Clean, modular code shipped in iterative sprints with staging builds, cross-device QA, security checks, and performance tuning.
+              We ship working progress every week on a staging link or test APK, checking edge cases, query performance, and mobile screens as we go instead of leaving QA for the last night.
             </p>
           </article>
 
-          <article class="process-card reveal" style="--delay: 210ms;">
-            <span class="process-step-num">04</span>
-            <h3>Launch &amp; Scale</h3>
+          <article class="timeline-step">
+            <span class="timeline-phase">Release &amp; after</span>
+            <h3>Launch &amp; clean handoff</h3>
             <p>
-              Smooth deployment to cloud servers, custom domains, or app stores—backed by documentation, monitoring, and long-term support.
+              We handle server setup, domains, SSL, or Play Store packaging, leave readable documentation behind, and stay available for follow-up improvements.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Internship & Community: Pure White Editorial Split -->
-    <section class="section band-light" id="internship" aria-labelledby="internship-heading">
+    <!-- Join Us (Combined Virtual Internship + Client Hunter) -->
+    <section class="section" id="join-us" aria-labelledby="join-heading">
       <div class="container">
-        <div class="internship-split reveal">
+        <div class="section-head-row reveal">
           <div>
-            <span class="section-tag">04 / Talent &amp; Community</span>
-            <h2 id="internship-heading" class="internship-title">Internship Program<span class="accent-dot">.</span></h2>
-            <p class="internship-desc">
-              Launch your engineering career with hands-on mentorship across <strong>10 specialized tracks</strong>—covering Web Development, Python/Django, Android, Unity Game Dev, AI/ML, UI/UX, and Automation. Build real projects alongside our developer community.
-            </p>
-            <div class="internship-actions">
-              <a href="https://internship.faizansoft.site" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-lg">
-                <span>Apply on Internship Portal</span>
-                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-              <a href="https://chat.whatsapp.com/Ciu1yWO6JHSGAV91GqpOKN" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark btn-lg">
-                <span>Join WhatsApp Community</span>
-              </a>
-            </div>
-          </div>
-
-          <div class="internship-tracks-box" aria-label="Specialized internship tracks">
-            <div class="tracks-header">
-              <span class="tracks-count">10 TRACKS</span>
-              <small>internship.faizansoft.site</small>
-            </div>
-            <ul class="tracks-list">
-              <li>Python &amp; Django Backend <span>01</span></li>
-              <li>Full-Stack Web Development <span>02</span></li>
-              <li>Android App Development <span>03</span></li>
-              <li>Unity 2D/3D Game Dev <span>04</span></li>
-              <li>AI, ML &amp; Automation <span>05</span></li>
-              <li>UI/UX, QA &amp; More <span>06&ndash;10</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section (Pitch-Black #000000) -->
-    <section class="section band-dark" id="contact" aria-labelledby="contact-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <div>
-            <span class="section-tag">05 / Start a Project</span>
-            <h2 id="contact-heading" class="section-title">Let's Build Together<span class="accent-dot">.</span></h2>
+            <span class="section-kicker">Join us</span>
+            <h2 id="join-heading" class="section-title">Two ways to <em>work with the studio</em></h2>
           </div>
           <p class="section-desc">
-            Tell us about your web platform, Android app, AI tool, or Unity game—or message us directly on WhatsApp for a fast estimate.
+            Whether you are an early-career developer looking to ship real projects or a sharp connector bringing us client work, here is where to start.
+          </p>
+        </div>
+
+        <div class="join-grid reveal">
+          <!-- Option 1: Virtual Internship -->
+          <article class="join-card">
+            <span class="join-type">Students &amp; early-career builders</span>
+            <h3>Virtual Internship</h3>
+            <p>
+              Work through guided, project-based tracks across Python/Django, full-stack web, Android, Unity game development, AI/ML, and UI/UX—supported by our active coding community.
+            </p>
+            <ul class="join-list">
+              <li>10 structured tracks with portfolio-ready deliverables</li>
+              <li>Code reviews and peer support inside our WhatsApp Coding Community</li>
+              <li>Open applications through our dedicated portal</li>
+            </ul>
+            <div class="join-actions">
+              <a href="https://internship.faizansoft.site" target="_blank" rel="noopener noreferrer" class="btn btn-ink btn-sm">
+                <span>Apply on Internship Portal</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+              <a href="https://chat.whatsapp.com/Ciu1yWO6JHSGAV91GqpOKN" target="_blank" rel="noopener noreferrer" class="text-link">
+                <span>WhatsApp Community</span>
+                <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Option 2: Client Hunter -->
+          <article class="join-card">
+            <span class="join-type">Commission-based &middot; Remote</span>
+            <h3>Client Hunter</h3>
+            <p>
+              Know founders, SMEs, or agencies who need custom Web, Android, AI, or Unity development? Bring qualified leads—our engineers handle scoping, demos, proposals, and delivery.
+            </p>
+            <ul class="join-list">
+              <li>Flexible hours, remote from anywhere, zero coding required</li>
+              <li>Direct technical backing on client discovery calls</li>
+              <li>Transparent milestone payouts via NayaPay, HBL, JazzCash, or EasyPaisa</li>
+            </ul>
+            <div class="join-actions">
+              <a href="careers.html" class="btn btn-primary btn-sm">
+                <span>View Client Hunter role</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-head-row reveal">
+          <div>
+            <span class="section-kicker">Contact</span>
+            <h2 id="contact-heading" class="section-title">Tell us what you're <em>building</em></h2>
+          </div>
+          <p class="section-desc">
+            Send a brief note about your project, timeline, and goals—or message us directly on WhatsApp if you prefer a quick conversation.
           </p>
         </div>
 
@@ -530,18 +485,14 @@
             </div>
 
             <div class="contact-row">
-              <span class="contact-label">Headquarters</span>
+              <span class="contact-label">Location</span>
               <p class="contact-value">Bahawalpur, Punjab, Pakistan</p>
-              <span class="contact-sub">Serving clients worldwide</span>
+              <span class="contact-sub">Working with clients locally and internationally</span>
             </div>
 
             <div class="contact-row">
-              <span class="contact-label">Quick Portals</span>
+              <span class="contact-label">Links</span>
               <div class="quick-portal-links">
-                <a href="careers.html">
-                  <span>We're Hiring — Client Hunters</span>
-                  <span aria-hidden="true">&rarr;</span>
-                </a>
                 <a href="https://internship.faizansoft.site" target="_blank" rel="noopener noreferrer">
                   <span>Internship Portal</span>
                   <span aria-hidden="true">&nearr;</span>
@@ -549,6 +500,10 @@
                 <a href="https://chat.whatsapp.com/Ciu1yWO6JHSGAV91GqpOKN" target="_blank" rel="noopener noreferrer">
                   <span>WhatsApp Coding Community</span>
                   <span aria-hidden="true">&nearr;</span>
+                </a>
+                <a href="careers.html">
+                  <span>Client Hunter (Commission Role)</span>
+                  <span aria-hidden="true">&rarr;</span>
                 </a>
               </div>
             </div>
@@ -595,7 +550,7 @@
                   <span class="btn-label">Send Project Inquiry</span>
                   <span class="btn-spinner" aria-hidden="true"></span>
                 </button>
-                <span class="form-note">RESPONSE TIME // &lt; 24 HOURS</span>
+                <span class="form-note">Typical reply time: under 24 hours</span>
               </div>
 
               <!-- Inline Status Feedback -->
@@ -607,44 +562,39 @@
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- Minimal Warm Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-brand-col">
+        <div>
           <a href="#top" class="brand">
             <span class="brand-logo-wrap">
-              <img src="assets/logo.jpeg" alt="FaizanSoft Labs Logo" class="brand-logo" width="34" height="34">
+              <img src="assets/logo.jpeg" alt="FaizanSoft Labs Logo" class="brand-logo" width="32" height="32">
             </span>
-            <span class="brand-text">
-              <span class="brand-name">FaizanSoft Labs</span>
-              <span class="brand-sub">Software &amp; Game Studio</span>
-            </span>
+            <span class="brand-name">FaizanSoft Labs</span>
           </a>
           <p class="footer-desc">
-            Engineering custom Web &amp; SaaS platforms, Android apps, AI automation tools, and Unity 2D/3D games from Bahawalpur, Pakistan for clients worldwide.
+            Independent software and game development studio in Bahawalpur, Pakistan building Django platforms, Android apps, AI tools, and Unity 6 games.
           </p>
         </div>
 
         <div class="footer-col">
-          <h4>Quick Links</h4>
+          <h4>Studio</h4>
           <ul class="footer-links">
-            <li><a href="#services">Services</a></li>
             <li><a href="#portfolio">Work</a></li>
-            <li><a href="#process">Process</a></li>
-            <li><a href="#internship">Internship Program</a></li>
-            <li><a href="careers.html">We're Hiring <span class="footer-hiring-tag">Open</span></a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#process">How we work</a></li>
+            <li><a href="careers.html">Careers (Client Hunter)</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>Ecosystem</h4>
+          <h4>Portals &amp; Live Apps</h4>
           <ul class="footer-links">
-            <li><a href="https://faizansoft.site" target="_blank" rel="noopener noreferrer">faizansoft.site</a></li>
             <li><a href="https://internship.faizansoft.site" target="_blank" rel="noopener noreferrer">Internship Portal</a></li>
-            <li><a href="https://clarix.faizansoft.site" target="_blank" rel="noopener noreferrer">Clarix AI Enhancer</a></li>
-            <li><a href="https://zynbox.duckdns.org/" target="_blank" rel="noopener noreferrer">ZynBox Downloader</a></li>
+            <li><a href="https://clarix.faizansoft.site" target="_blank" rel="noopener noreferrer">Clarix AI Photo Enhancer</a></li>
+            <li><a href="https://zynbox.duckdns.org/" target="_blank" rel="noopener noreferrer">ZynBox</a></li>
             <li><a href="https://chat.whatsapp.com/Ciu1yWO6JHSGAV91GqpOKN" target="_blank" rel="noopener noreferrer">WhatsApp Community</a></li>
           </ul>
         </div>
@@ -674,7 +624,7 @@
 
       <div class="footer-bottom">
         <p>&copy; 2026 FaizanSoft Labs. All rights reserved.</p>
-        <p class="footer-location">BAHAWALPUR, PK &middot; SERVING CLIENTS WORLDWIDE</p>
+        <p>Bahawalpur, Punjab, Pakistan</p>
       </div>
     </div>
   </footer>
@@ -689,7 +639,7 @@
       <div class="modal-hero" id="modal-hero">
         <span class="modal-badge" id="modal-category"></span>
         <span class="modal-live-pill" id="modal-live-pill" hidden>
-          <span class="pulse-dot" aria-hidden="true"></span> Live Deployment
+          <span class="live-pill-dot" aria-hidden="true"></span> Live
         </span>
       </div>
 
@@ -698,7 +648,7 @@
         <p id="modal-summary" class="modal-summary"></p>
 
         <div class="modal-section">
-          <h4>Key Highlights &amp; Capabilities</h4>
+          <h4>Key Highlights</h4>
           <ul id="modal-highlights" class="modal-highlights"></ul>
         </div>
 
@@ -709,27 +659,16 @@
 
         <div class="modal-actions">
           <a href="#" id="modal-live-btn" class="btn btn-primary" target="_blank" rel="noopener noreferrer" hidden>
-            <span>Open Live Project</span>
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            <span>Open live project</span>
+            <span aria-hidden="true">&nearr;</span>
           </a>
           <button type="button" id="modal-inquire-btn" class="btn btn-outline">
-            Build Something Similar
+            Build something similar
           </button>
         </div>
       </div>
     </div>
   </div>
-
-  <!-- Floating We're Hiring Button -->
-  <a
-    href="careers.html"
-    class="hiring-float"
-    aria-label="We're Hiring - Join as a Client Hunter"
-  >
-    <span class="hiring-dot" aria-hidden="true"></span>
-    <span>We're Hiring</span>
-    <svg class="hiring-float-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-  </a>
 
   <!-- Floating WhatsApp Button -->
   <a
