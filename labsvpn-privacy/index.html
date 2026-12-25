@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LabsVPN Privacy Policy — FaizanSoft Labs</title>
+  <meta
+    name="description"
+    content="Official No-Logs Privacy Policy and Android VpnService disclosure for LabsVPN (com.faizansoft.labsvpn) by FaizanSoft Labs."
+  />
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #111827;
+      --surface-elevated: #161f32;
+      --border: #1f2937;
+      --text-primary: #f3f4f6;
+      --text-secondary: #9ca3af;
+      --text-muted: #6b7280;
+      --cyan: #22d3ee;
+      --emerald: #10b981;
+      --indigo: #6366f1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top center, rgba(34, 211, 238, 0.08), transparent 45%), var(--bg);
+      color: var(--text-primary);
+      line-height: 1.7;
+      min-height: 100vh;
+      padding: 32px 16px 64px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, rgba(17, 24, 39, 0.96), rgba(22, 31, 50, 0.92));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 32px;
+      margin-bottom: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: var(--emerald);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .badge::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 8px var(--emerald);
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 4vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .subtitle {
+      color: var(--text-secondary);
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    .meta-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    .meta-grid strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+    }
+
+    .summary-card h3 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--cyan);
+      margin-bottom: 6px;
+    }
+
+    .summary-card p {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 30px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(34, 211, 238, 0.14);
+      border: 1px solid rgba(34, 211, 238, 0.3);
+      color: var(--cyan);
+      font-size: 0.85rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    p {
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+      font-size: 0.96rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 10px 0 12px 20px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li strong {
+      color: var(--text-primary);
+    }
+
+    .highlight-box {
+      background: rgba(34, 211, 238, 0.06);
+      border: 1px solid rgba(34, 211, 238, 0.25);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-top: 12px;
+      color: var(--text-primary);
+      font-size: 0.93rem;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: rgba(255, 255, 255, 0.07);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--cyan);
+    }
+
+    a {
+      color: var(--cyan);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .contact-item {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+      font-weight: 700;
+    }
+
+    .contact-value {
+      font-size: 0.95rem;
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero,
+      section {
+        padding: 22px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="badge">Strict No-Logs Verified Policy</div>
+      <h1>LabsVPN Privacy Policy</h1>
+      <p class="subtitle">
+        Fast, private WireGuard&reg; VPN engineered by <strong>FaizanSoft Labs</strong>.
+        Your privacy is not a feature&mdash;it is our architecture.
+      </p>
+      <div class="meta-grid">
+        <div><strong>App:</strong> LabsVPN (<code>com.faizansoft.labsvpn</code>)</div>
+        <div><strong>Developer:</strong> FaizanSoft Labs</div>
+        <div><strong>Effective Date:</strong> December 25, 2026</div>
+      </div>
+    </header>
+
+    <div class="summary-strip">
+      <div class="summary-card">
+        <h3>Zero Activity Logs</h3>
+        <p>We never record browsing history, DNS queries, traffic destinations, IP addresses, or connection timestamps.</p>
+      </div>
+      <div class="summary-card">
+        <h3>No Account Required</h3>
+        <p>Use LabsVPN without registration, email addresses, phone numbers, or personal identifiers.</p>
+      </div>
+      <div class="summary-card">
+        <h3>On-Device Counters</h3>
+        <p>Live speed and session traffic stats are computed locally on Android and never leave your device.</p>
+      </div>
+    </div>
+
+    <section id="no-logs">
+      <h2><span class="num">1</span> Strict No-Logs Policy</h2>
+      <p>
+        FaizanSoft Labs operates <strong>LabsVPN</strong> under a strict <strong>No-Logs Policy</strong>.
+        We do <strong>not</strong> log, monitor, store, share, or sell any of the following data:
+      </p>
+      <ul>
+        <li><strong>Browsing History &amp; Traffic Content:</strong> Websites visited, apps used, files downloaded, or packet payloads.</li>
+        <li><strong>DNS Queries:</strong> Domain names resolved while connected to our VPN servers.</li>
+        <li><strong>Traffic Destinations:</strong> Destination IP addresses, hostnames, or ports accessed through the tunnel.</li>
+        <li><strong>IP Addresses:</strong> Your originating (source) IP address or assigned VPN tunnel IP address.</li>
+        <li><strong>Connection Timestamps:</strong> When you connect, disconnect, or how long any VPN session lasts.</li>
+      </ul>
+      <p>
+        Because we do not collect or retain user activity logs on our VPN nodes, we have no browsing records to
+        disclose or sell to third parties.
+      </p>
+    </section>
+
+    <section id="vpn-service">
+      <h2><span class="num">2</span> Android <code>VpnService</code> API Disclosure</h2>
+      <p>
+        LabsVPN uses the official Android <code>VpnService</code> API as the core functionality of the application.
+        In full compliance with Google Play&rsquo;s VPN Policy:
+      </p>
+      <ul>
+        <li>
+          <strong>Sole Purpose:</strong> Android&rsquo;s <code>VpnService</code> is used exclusively to establish an
+          encrypted, device-level <strong>WireGuard</strong> tunnel between your Android device and our remote VPN
+          servers to protect your network privacy and security (such as on public Wi-Fi).
+        </li>
+        <li>
+          <strong>End-to-End Tunnel Encryption:</strong> All device traffic routed through the VPN tunnel is encrypted
+          using modern WireGuard cryptography (ChaCha20-Poly1305 authenticated encryption and Curve25519 key exchange).
+        </li>
+        <li>
+          <strong>No Ad Manipulation or Traffic Monetization:</strong> LabsVPN does <strong>not</strong> redirect,
+          intercept, inject, or manipulate user traffic from other apps for advertising, analytics, data brokerage, or
+          monetization purposes.
+        </li>
+        <li>
+          <strong>User Control:</strong> The VPN tunnel is only activated after you explicitly grant Android&rsquo;s
+          system VPN permission and initiate a connection, and can be disconnected at any time from the app or the
+          Android Quick Settings tile.
+        </li>
+      </ul>
+      <div class="highlight-box">
+        <strong>Google Play Data Safety Summary:</strong> LabsVPN does not collect or share personal user data,
+        does not include third-party advertising SDKs, and routes traffic strictly through an encrypted WireGuard
+        tunnel initiated by the user.
+      </div>
+    </section>
+
+    <section id="data-collected">
+      <h2><span class="num">3</span> Data Collected &amp; Local On-Device Storage</h2>
+      <p>
+        <strong>No Personal Data Collected:</strong> LabsVPN does not require account creation or login. We do not
+        collect your name, email address, phone number, contacts, precise location, or device advertising ID.
+      </p>
+      <p>
+        <strong>Local Traffic Statistics:</strong> The live download/upload speed and session transfer counters shown
+        in LabsVPN are calculated entirely locally on your device using Android&rsquo;s built-in
+        <code>TrafficStats</code> API. These numbers exist only in memory while the app is running and are
+        <strong>never</strong> transmitted to FaizanSoft Labs or any external server.
+      </p>
+      <p>
+        <strong>Local App Preferences:</strong> Your chosen VPN server location and optional UI settings (such as
+        Auto-Connect, Kill Switch preference, and Signal Indicator visibility) are stored solely on your device using
+        Android local storage (<code>SharedPreferences</code>) and are removed if you clear app data or uninstall
+        LabsVPN.
+      </p>
+    </section>
+
+    <section id="third-party">
+      <h2><span class="num">4</span> Third-Party Services &amp; Children&rsquo;s Privacy</h2>
+      <p>
+        LabsVPN does not integrate third-party advertising networks, behavioral tracking SDKs, or data brokers.
+        Our VPN infrastructure is self-managed on dedicated cloud servers to ensure end-to-end control over privacy
+        and security.
+      </p>
+      <p>
+        LabsVPN is a general-audience privacy utility and is not directed to children under the age of 13. We do not
+        knowingly collect any personal information from children.
+      </p>
+    </section>
+
+    <section id="changes-contact">
+      <h2><span class="num">5</span> Policy Updates &amp; Contact Information</h2>
+      <p>
+        We may update this Privacy Policy periodically to reflect improvements to LabsVPN or changes in platform
+        requirements. Any updates will be published on this page with an updated Effective Date.
+      </p>
+      <p>
+        If you have questions about this Privacy Policy, our No-Logs commitment, or LabsVPN&rsquo;s security
+        practices, please contact us:
+      </p>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-label">Developer</div>
+          <div class="contact-value">FaizanSoft Labs</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Email</div>
+          <div class="contact-value">
+            <a href="mailto:contact@faizansoft.site">contact@faizansoft.site</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Website</div>
+          <div class="contact-value">
+            <a href="https://faizansoft.site" target="_blank" rel="noopener noreferrer">https://faizansoft.site</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Effective Date</div>
+          <div class="contact-value">December 25, 2026</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 FaizanSoft Labs. All rights reserved. LabsVPN (<code>com.faizansoft.labsvpn</code>).
+    </footer>
+  </main>
+</body>
+</html>
